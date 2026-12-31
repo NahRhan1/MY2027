@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10121c">
+<meta name="description" content="Personal Growth OS 2027 — bangun skill, kebiasaan, kesehatan, keuangan, dan diri dari dalam.">
+<title>MY 2027 — Personal Growth OS</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="#home"><span class="brand-mark">✳</span><span>MY<span class="brand-light">2027</span><small>PERSONAL GROWTH OS</small></span></a>
+    <div class="side-label">WORKSPACE</div>
+    <nav>
+      <a class="nav-link active" href="#home"><span>◫</span> Overview</a>
+      <a class="nav-link" href="#daily"><span>✦</span> Daily missions</a>
+      <a class="nav-link" href="#habits"><span>⌁</span> Habit tracker</a>
+      <a class="nav-link" href="#roadmap"><span>◷</span> Year roadmap</a>
+      <a class="nav-link" href="#journal"><span>✎</span> Inner journal</a>
+      <a class="nav-link" href="#inspiration"><span>✧</span> Perspective</a>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="side-quote">“Open your lens<br>to see the light.”</div>
+      <div class="side-year">YOUR YEAR · 2027</div>
+    </div>
+  </aside>
+
+  <main class="main-content" id="home">
+    <header class="topbar">
+      <div class="mobile-brand">✳ MY2027</div>
+      <div class="top-date" id="todayLabel">YOUR PERSONAL GROWTH SPACE</div>
+      <div class="top-actions"><span class="live-dot"></span><span>YOUR OWN PACE</span><button class="icon-btn" id="settingsBtn" aria-label="Pengaturan">⚙</button></div>
+    </header>
+
+    <section class="hero reveal">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> THE YEAR OF BUILDING</div>
+        <h1>Become who<br>you <em>choose</em> to be.</h1>
+        <p>365 hari untuk membangun masa depan — dan versi diri yang lebih kuat dari dalam.</p>
+        <div class="hero-buttons"><a class="btn btn-primary" href="#daily">Mulai hari ini <span>↗</span></a><a class="text-link" href="#roadmap">Lihat perjalanan <span>→</span></a></div>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi pertumbuhan abstrak">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+        <div class="core"><span>27</span><small>GROW</small></div>
+        <div class="orbit-tag tag-top">MIND · BODY · PURPOSE</div><div class="orbit-tag tag-bottom">SMALL STEPS / BIG CHANGE</div>
+        <div class="spark s1">✦</div><div class="spark s2">✧</div><div class="spark s3">✳</div>
+      </div>
+      <div class="hero-bottom"><span>01 / 12 — YOUR NEXT CHAPTER</span><span>PROGRESS OVER PERFECTION</span></div>
+    </section>
+
+    <section class="stats-grid reveal">
+      <article class="stat-card"><div class="stat-top"><span>YEAR PROGRESS</span><span class="stat-icon">◷</span></div><strong id="yearProgress">0%</strong><div class="progress-track"><div id="yearBar" class="progress-fill"></div></div><small id="daysLeft">365 days to shape</small></article>
+      <article class="stat-card"><div class="stat-top"><span>MISSIONS DONE</span><span class="stat-icon">✦</span></div><strong id="missionCount">0</strong><div class="stat-note">small wins add up</div><small>Setiap langkah tetap berarti.</small></article>
+      <article class="stat-card"><div class="stat-top"><span>ACTIVE HABITS</span><span class="stat-icon">⌁</span></div><strong id="habitCount">0<span class="unit"> / 6</span></strong><div class="stat-note">build your rhythm</div><small>Mulai kecil, ulangi lagi.</small></article>
+      <article class="stat-card accent-stat"><div class="stat-top"><span>YOUR NORTH STAR</span><span class="stat-icon">✧</span></div><strong class="north-star">Purpose</strong><div class="stat-note">grow with intention</div><small>Jadi berguna, bukan sekadar terlihat berhasil.</small></article>
+    </section>
+
+    <section class="section-block reveal" id="daily">
+      <div class="section-heading"><div><div class="eyebrow">TODAY'S FOCUS</div><h2>Make today count<span class="accent-dot">.</span></h2><p>Checklist yang realistis. Nggak harus sempurna — yang penting hadir.</p></div><div class="date-chip" id="dateChip">JAN 01, 2027</div></div>
+      <div class="daily-layout">
+        <div class="mission-panel panel">
+          <div class="panel-head"><div><span class="panel-kicker">DAILY MISSIONS</span><h3>Today's little wins</h3></div><span class="counter-pill" id="missionCounter">0 / 6</span></div>
+          <div id="missionList" class="mission-list"></div>
+          <div class="mission-footer"><span id="missionMessage">Mulai dari satu hal kecil.</span><button class="reset-link" id="resetMissions">Reset hari ini ↻</button></div>
+        </div>
+        <div class="focus-panel panel">
+          <div class="panel-kicker">A NOTE TO YOURSELF</div>
+          <div class="focus-symbol">✳</div>
+          <h3>Progress is a practice.</h3>
+          <p>Lu nggak perlu mengubah seluruh hidup dalam satu hari. Pilih satu tindakan yang mendekatkan lu pada tujuan.</p>
+          <div class="focus-rule"></div><span class="focus-foot">SHOW UP · LEARN · REFLECT</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block reveal" id="habits">
+      <div class="section-heading"><div><div class="eyebrow">CONSISTENCY LAB</div><h2>Build your rhythm<span class="accent-dot">.</span></h2><p>Centang kebiasaan saat lu benar-benar melakukannya hari ini.</p></div><span class="subtle-label">DAILY HABITS</span></div>
+      <div class="habit-grid" id="habitGrid"></div>
+    </section>
+
+    <section class="section-block reveal" id="roadmap">
+      <div class="section-heading"><div><div class="eyebrow">THE BIG PICTURE</div><h2>12 months. One direction.</h2><p>Setiap fase punya fokus. Sesuaikan dengan kalender kuliah dan kondisi nyata.</p></div></div>
+      <div class="roadmap-grid">
+        <article class="road-card"><span class="road-num">01 — 03</span><div class="road-icon">⌘</div><h3>Build the base</h3><p>Python, logika, matematika dasar, English, rutinitas belajar.</p><span class="road-tag">FOUNDATION</span></article>
+        <article class="road-card"><span class="road-num">04 — 06</span><div class="road-icon">◈</div><h3>Make things</h3><p>SQL, Excel, Pandas, analisis data, proyek kecil yang selesai.</p><span class="road-tag">DEVELOPMENT</span></article>
+        <article class="road-card"><span class="road-num">07 — 09</span><div class="road-icon">⌬</div><h3>Find your edge</h3><p>Statistik, machine learning dasar, eksplorasi bidang dan magang.</p><span class="road-tag">EXPLORATION</span></article>
+        <article class="road-card"><span class="road-num">10 — 12</span><div class="road-icon">↗</div><h3>Show your work</h3><p>Rapikan portofolio, CV, dokumentasi, evaluasi dan rencana 2028.</p><span class="road-tag">EXECUTION</span></article>
+      </div>
+    </section>
+
+    <section class="section-block reveal" id="journal">
+      <div class="section-heading"><div><div class="eyebrow">INNER WORK</div><h2>Look inward, grow outward.</h2><p>Perubahan dari dalam juga perlu ruang untuk didengar.</p></div></div>
+      <div class="journal-layout">
+        <div class="journal-card panel">
+          <div class="panel-kicker">DAILY REFLECTION</div><h3>Check in with yourself.</h3>
+          <label for="journalMood">Apa suasana hati lu hari ini?</label>
+          <select id="journalMood"><option value="">Pilih suasana hati...</option><option>Tenang</option><option>Bersemangat</option><option>Capek, tapi bertahan</option><option>Cemas atau banyak pikiran</option><option>Kurang fokus</option><option>Bersyukur</option></select>
+          <label for="journalWin">Apa satu hal yang lu lakukan dengan baik?</label><textarea id="journalWin" rows="2" placeholder="Sekecil apa pun, tulis di sini..."></textarea>
+          <label for="journalLearn">Apa yang lu pelajari tentang diri sendiri?</label><textarea id="journalLearn" rows="2" placeholder="Hal yang ingin lu pahami atau perbaiki..."></textarea>
+          <label for="journalTomorrow">Satu niat untuk besok</label><input id="journalTomorrow" placeholder="Besok gue akan...">
+          <button class="btn btn-primary save-journal" id="saveJournal">Simpan refleksi <span>↗</span></button><span class="save-status" id="journalStatus">Tersimpan di perangkat ini.</span>
+        </div>
+        <div class="values-card panel"><div class="panel-kicker">YOUR INNER COMPASS</div><h3>Character before applause.</h3><div class="value-row"><span>01</span><div><b>Integrity</b><small>Jujur pada diri sendiri, bahkan saat tidak ada yang melihat.</small></div></div><div class="value-row"><span>02</span><div><b>Curiosity</b><small>Tetap mau belajar dan mengakui hal yang belum diketahui.</small></div></div><div class="value-row"><span>03</span><div><b>Resilience</b><small>Bangkit dengan cara sehat, bukan memaksa diri tanpa batas.</small></div></div><div class="value-row"><span>04</span><div><b>Contribution</b><small>Gunakan kemampuan untuk membantu dan memberi manfaat.</small></div></div></div>
+      </div>
+    </section>
+
+    <section class="section-block reveal" id="inspiration">
+      <div class="section-heading"><div><div class="eyebrow">PERSPECTIVES TO CARRY</div><h2>Borrow wisdom. Build your own.</h2><p>Prinsip dan gagasan yang terinspirasi dari perjalanan tokoh — bukan kutipan verbatim.</p></div></div>
+      <div class="inspo-grid">
+        <article class="inspo-card"><span class="inspo-index">01 / BUILD</span><h3>Bill Gates</h3><p>Terus belajar, cari masalah nyata untuk diselesaikan, dan ukur keberhasilan dari dampak yang bisa dirasakan orang lain.</p><span class="inspo-line">LEARNING · IMPACT</span></article>
+        <article class="inspo-card"><span class="inspo-index">02 / THINK BIG</span><h3>Elon Musk</h3><p>Berani mempertanyakan asumsi. Pecah persoalan besar menjadi prinsip dasar, lalu uji ide lewat kerja nyata dan iterasi.</p><span class="inspo-line">FIRST PRINCIPLES · EXECUTION</span></article>
+        <article class="inspo-card"><span class="inspo-index">03 / CONNECT</span><h3>Mark Zuckerberg</h3><p>Bangun sesuatu yang berguna, dengarkan pengguna, dan terus perbaiki produk. Teknologi terbaik membantu manusia terhubung.</p><span class="inspo-line">PRODUCT · COMMUNITY</span></article>
+        <article class="inspo-card"><span class="inspo-index">04 / DISCIPLINE</span><h3>Timothy Ronald</h3><p>Ambil tanggung jawab atas keputusan, tingkatkan literasi finansial, dan pahami risiko sebelum mengejar hasil besar.</p><span class="inspo-line">OWNERSHIP · FINANCIAL LITERACY</span></article>
+        <article class="inspo-card"><span class="inspo-index">05 / PURPOSE</span><h3>Jusuf Hamka</h3><p>Jadikan keberhasilan sebagai kesempatan untuk berbagi. Kerja keras akan lebih bermakna saat dibarengi kepedulian dan manfaat sosial.</p><span class="inspo-line">HUMILITY · GIVING</span></article>
+      </div>
+      <div class="closing-quote"><span>✳</span><p>Build a life you respect when nobody is watching.</p><small>YOUR 2027 REMINDER</small></div>
+    </section>
+
+    <footer><span>MY2027 · PERSONAL GROWTH OS</span><span>OPEN YOUR LENS TO SEE THE LIGHT ✳</span></footer>
+  </main>
+</div>
+
+<div class="toast" id="toast"></div>
+<div class="modal-backdrop" id="settingsModal"><div class="settings-modal panel"><button class="modal-close" id="closeSettings">×</button><div class="eyebrow">YOUR PREFERENCES</div><h2>Make it yours.</h2><label for="reminderTime">Jam pengingat harian</label><input type="time" id="reminderTime" value="19:00"><p class="modal-note">Pengingat browser hanya dapat muncul jika izin notifikasi diberikan dan browser/perangkat mendukungnya. Untuk pengingat terjadwal saat web tertutup, gunakan fitur Tasks/Reminders di ChatGPT atau kalender perangkat.</p><button class="btn btn-primary" id="enableReminder">Aktifkan notifikasi saat halaman terbuka</button><div class="modal-note" id="reminderStatus">Pengingat lokal belum diaktifkan.</div></div></div>
+<script src="app.js"></script>
+</body>
+</html>

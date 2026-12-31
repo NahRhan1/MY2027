@@ -1,0 +1,16 @@
+{
+  "name": "MY2027 — Personal Growth OS",
+  "short_name": "MY2027",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d0f18",
+  "theme_color": "#10121c",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
